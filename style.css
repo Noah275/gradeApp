@@ -1,0 +1,12 @@
+.gradeBox{
+    border: 1px solid;
+    width: 700px;
+    margin: 5rem auto;
+    padding: 5rem;
+    display: flex;
+    gap: 3rem;
+    background-color: aqua;
+    
+
+}
+
